@@ -6,9 +6,10 @@ from email.mime.text import MIMEText
 from crewai import Agent, Crew, LLM, Task
 from crewai_tools import SerperDevTool
 
-# 1. إعداد نموذج Groq المجاني والذكي
+# 1. إعداد نموذج Groq عبر توافقية OpenAI المباشرة (لا يحتاج لحزم إضافية)
 groq_llm = LLM(
-    model="groq/llama-3.3-70b-versatile",
+    model="openai/llama-3.3-70b-versatile",
+    base_url="https://api.groq.com/openai/v1",
     api_key=os.getenv("GROQ_API_KEY"),
 )
 
@@ -89,12 +90,10 @@ def send_email_report(report_content):
 if __name__ == "__main__":
   print("## 🚀 جاري تشغيل وكيل أخبار الطاقات المتجددة عبر Groq المجاني... ##")
 
-  # تنفيذ مهام الوكيل واستخراج التقرير
   final_report = renewable_crew.kickoff()
 
   print("\n--- 📋 نص التقرير الناتج ---")
   print(final_report)
   print("---------------------------\n")
 
-  # إرسال التقرير الناتج مباشرة للإيميل
   send_email_report(str(final_report))
