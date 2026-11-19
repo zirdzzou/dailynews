@@ -1,9 +1,9 @@
 name: Renewable News Agent Daily Run
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '0 7 * * *' # يعمل يومياً على الساعة 7 صباحاً UTC
+    - cron: '0 7 * * *' # يعمل يومياً الساعة 7:00 صباحاً بتوقيت UTC
+  workflow_dispatch: # يتيح التشغيل اليدوي متى شئت
 
 jobs:
   run-agent:
@@ -15,18 +15,19 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.11'
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install crewai crewai-tools
+          pip install crewai crewai-tools openai requests python-dotenv
 
-      - name: Run Agent
+      - name: Run Python Script
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
           RECEIVER_EMAIL: ${{ secrets.RECEIVER_EMAIL }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
-        run: python main.py
+        run: |
+          python main.py
