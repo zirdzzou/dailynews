@@ -1,103 +1,137 @@
+from datetime import datetime, timezone
 import os
 import smtplib
 from email.header import Header
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
-from crewai import Agent, Crew, LLM, Task
-from crewai.tools import tool
-from dotenv import load_dotenv
+import xml.etree.ElementTree as ET
+from ddgs import DDGS
+import requests
 
-load_dotenv()
+# استعلامات البحث المجانية عبر DuckDuckGo
+QUERIES = {
+    "global": (
+        "renewable energy solar wind battery storage news 2026"
+    ),
+    "algeria": (
+        "الطاقات المتجددة الجزائر الطاقة الشمسية سونلغاز سوناطراك"
+    ),
+}
+
+# مصادر RSS احتياطية مجانية (لا تحتاج لأي مفتاح)
+RSS_FEEDS = [
+    (
+        "https://news.google.com/rss/search?q=renewable+energy+solar+wind&hl=en-US&gl=US&ceid=US:en"
+    ),
+    (
+        "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1&hl=ar&gl=DZ&ceid=DZ:ar"
+    ),
+]
 
 
-def check_required_env_vars():
-  if not os.getenv("GROQ_API_KEY"):
-    raise EnvironmentError(
-        "❌ متغير البيئة GROQ_API_KEY مفقود! أضفه في GitHub Secrets أو ملف .env"
-    )
-
-
-check_required_env_vars()
-
-# 1. نموذج Groq المجاني عبر المزوّد المدمج openai مع base_url
-groq_llm = LLM(
-    model="openai/llama-3.3-70b-versatile",
-    base_url="https://api.groq.com/openai/v1",
-    api_key=os.getenv("GROQ_API_KEY").strip(),
-)
-
-
-# 2. أداة بحث مجانية بالكامل عبر DuckDuckGo بدون أي API Key إضافي
-@tool("free_web_search")
-def free_web_search(query: str) -> str:
-  """يبحث في الويب عن أحدث الأخبار والمعلومات باستخدام DuckDuckGo دون الحاجة لمفتاح API."""
+def fetch_ddg_news(query: str, max_results: int = 5) -> list[dict]:
+  """جلب نتائج بحث مجانية من DuckDuckGo دون أي API Key."""
+  items = []
   try:
-    from ddgs import DDGS
-
-    results = []
     with DDGS() as ddgs:
-      for r in ddgs.text(query, max_results=5):
-        title = r.get("title", "")
-        href = r.get("href", "")
-        body = r.get("body", "")
-        results.append(f"- العنوان: {title}\n  الرابط: {href}\n  الملخص: {body}")
-    return "\n\n".join(results) if results else "لم يتم العثور على نتائج."
+      for r in ddgs.text(query, max_results=max_results):
+        items.append({
+            "title": (r.get("title") or "").strip(),
+            "url": (r.get("href") or "").strip(),
+            "snippet": (r.get("body") or "").strip(),
+        })
   except Exception as e:
-    return f"تعذر إجراء البحث حالياً: {e}"
+    items.append({
+        "title": "تنبيه أثناء البحث عبر DuckDuckGo",
+        "url": "",
+        "snippet": str(e),
+    })
+  return items
 
 
-# 3. وكيل البحث والتحليل
-renewable_researcher = Agent(
-    role="باحث متخصص في أخبار الطاقات المتجددة",
-    goal=(
-        "جمع أحدث الأخبار العالمية والمحلية في الجزائر حول الطاقات المتجددة"
-        " وتلخيصها بدقة واحترافية."
-    ),
-    backstory=(
-        "خبير مخضرم في تحليل أسواق الطاقة والتقنيات النظيفة، يتابع باستمرار"
-        " التطورات الحديثة في الطاقة الشمسية، الرياح، وتخزين الطاقة، بالإضافة إلى"
-        " المشاريع الاستراتيجية في الجزائر."
-    ),
-    tools=[free_web_search],
-    llm=groq_llm,
-    verbose=True,
-)
-
-# 4. المهمة البحثية
-research_task = Task(
-    description=(
-        "ابحث في شبكة الويب عن أحدث أخبار الطاقات المتجددة.\nقم بتضمين:\n1."
-        " أبرز التطورات العالمية في الطاقة الشمسية، الرياح، وتخزين الطاقة.\n2."
-        " المستجدات والمشاريع الخاصة بالجزائر في مجال الطاقات المتجددة (مثل مشاريع"
-        " الطاقة الشمسية، خطط سوناطراك أو سونلغاز أو وزارة الطاقة).\n"
-        "اكتب التقرير بلغة عربية فصحى احترافية ومقسماً بشكل منظم."
-    ),
-    expected_output=(
-        "تقرير احترافي ومنظم باللغة العربية يتضمن الأقسام التالية:\n- مقدمة"
-        " قصيرة\n- التطورات العالمية\n- المستجدات والمشاريع في الجزائر\n- خاتمة"
-        " ومؤشرات"
-    ),
-    agent=renewable_researcher,
-)
-
-# 5. تجميع فريق العمل
-renewable_crew = Crew(
-    agents=[renewable_researcher],
-    tasks=[research_task],
-    verbose=True,
-)
+def fetch_rss_items(feed_url: str, limit: int = 4) -> list[dict]:
+  """جلب أخبار من خلاصة RSS مباشرة كبديل أو داعم مجاني."""
+  items = []
+  try:
+    resp = requests.get(feed_url, timeout=15)
+    resp.raise_for_status()
+    root = ET.fromstring(resp.content)
+    for item in root.findall(".//item")[:limit]:
+      title = (item.findtext("title") or "").strip()
+      link = (item.findtext("link") or "").strip()
+      desc = (item.findtext("description") or "").strip()
+      if title:
+        items.append({"title": title, "url": link, "snippet": desc})
+  except Exception:
+    pass
+  return items
 
 
-# 6. إرسال التقرير عبر البريد الإلكتروني (اختياري؛ يُتخطى تلقائياً إذا لم تُضبط بيانات البريد)
+def format_section(title: str, items: list[dict]) -> str:
+  lines = [f"## {title}", ""]
+  if not items:
+    lines.append("- لا توجد أخبار متاحة حالياً في هذا القسم.")
+    lines.append("")
+    return "\n".join(lines)
+
+  for idx, item in enumerate(items, start=1):
+    t = item.get("title") or "بدون عنوان"
+    u = item.get("url") or ""
+    s = item.get("snippet") or ""
+    lines.append(f"{idx}. **{t}**")
+    if s:
+      lines.append(f"   - ملخص: {s}")
+    if u:
+      lines.append(f"   - المصدر: {u}")
+    lines.append("")
+  return "\n".join(lines)
+
+
+def build_report() -> str:
+  now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+  global_news = fetch_ddg_news(QUERIES["global"], max_results=5)
+  algeria_news = fetch_ddg_news(QUERIES["algeria"], max_results=5)
+
+  # دعم إضافي من RSS في حال كانت نتائج البحث قليلة
+  if len(global_news) < 2:
+    global_news.extend(fetch_rss_items(RSS_FEEDS[0], limit=3))
+  if len(algeria_news) < 2:
+    algeria_news.extend(fetch_rss_items(RSS_FEEDS[1], limit=3))
+
+  report_parts = [
+      "# 🌱 تقرير أخبار الطاقات المتجددة اليومي (بدون API Key)",
+      f"**تاريخ التوليد:** {now_str}",
+      "",
+      "## مقدمة قصيرة",
+      (
+          "تجميع آلي مجاني لأحدث المستجدات المتعلقة بالطاقات المتجددة"
+          " (الشمسية، الرياح، وتخزين الطاقة) عالمياً وفي الجزائر دون الاعتماد"
+          " على مفاتيح API خارجية للنماذج."
+      ),
+      "",
+      format_section("التطورات العالمية في الطاقات المتجددة", global_news),
+      format_section("المستجدات والمشاريع في الجزائر", algeria_news),
+      "## خاتمة ومؤشرات",
+      (
+          f"- عدد العناصر المجمّعة للتطورات العالمية: {len(global_news)}\n"
+          f"- عدد العناصر المجمّعة للجزائر: {len(algeria_news)}\n"
+          "- تم توليد هذا التقرير تلقائياً عبر سكربت بايثون مستقل."
+      ),
+  ]
+  return "\n".join(report_parts)
+
+
 def send_email_report(report_content: str):
+  """إرسال التقرير عبر البريد الإلكتروني إذا تم ضبط بيانات Gmail؛ وإلا يتم تخطيه."""
   sender_email = os.getenv("SENDER_EMAIL")
   receiver_email = os.getenv("RECEIVER_EMAIL")
   app_password = os.getenv("EMAIL_APP_PASSWORD")
 
   if not sender_email or not receiver_email or not app_password:
     print(
-        "⚠️ معلومات البريد الإلكتروني غير مضبوطة، تم تخطي الإرسال عبر البريد"
-        " والاكتفاء بطباعة التقرير."
+        "ℹ️ لم يتم ضبط متغيرات البريد الإلكتروني، تم الاكتفاء بعرض التقرير"
+        " في السجل."
     )
     return
 
@@ -105,28 +139,22 @@ def send_email_report(report_content: str):
   msg["From"] = sender_email
   msg["To"] = receiver_email
   msg["Subject"] = Header(
-      "🌱 تقرير أخبار الطاقات المتجددة اليومي - AI Agent", "utf-8"
+      "🌱 تقرير أخبار الطاقات المتجددة اليومي", "utf-8"
   )
   msg.attach(MIMEText(report_content, "plain", "utf-8"))
 
   try:
-    print("📧 جاري إرسال التقرير إلى بريدك الإلكتروني...")
     with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as server:
       server.starttls()
       server.login(sender_email, app_password)
       server.sendmail(sender_email, receiver_email, msg.as_string())
-    print("✅ تم إرسال البريد الإلكتروني بنجاح!")
+    print("✅ تم إرسال التقرير عبر البريد الإلكتروني بنجاح!")
   except Exception as e:
-    print(f"❌ حدث خطأ أثناء إرسال البريد الإلكتروني: {e}")
+    print(f"❌ تعذر إرسال البريد الإلكتروني: {e}")
 
 
 if __name__ == "__main__":
-  print("## 🚀 جاري تشغيل وكيل أخبار الطاقات المتجددة عبر Groq... ##")
-  result = renewable_crew.kickoff()
-  report_text = getattr(result, "raw", str(result))
-
-  print("\n--- 📋 نص التقرير الناتج ---")
-  print(report_text)
-  print("---------------------------\n")
-
-  send_email_report(report_text)
+  print("## 🚀 جاري تشغيل التقرير المجاني بدون أي API Key... ##")
+  final_report = build_report()
+  print("\n" + final_report + "\n")
+  send_email_report(final_report)
