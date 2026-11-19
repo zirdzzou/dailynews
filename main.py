@@ -4,34 +4,49 @@ from email.header import Header
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from crewai import Agent, Crew, LLM, Task
-from crewai_tools import SerperDevTool
+from crewai.tools import tool
 from dotenv import load_dotenv
 
 load_dotenv()
 
 
 def check_required_env_vars():
-  required_vars = ["GROQ_API_KEY", "SERPER_API_KEY"]
-  missing = [var for var in required_vars if not os.getenv(var)]
-  if missing:
+  if not os.getenv("GROQ_API_KEY"):
     raise EnvironmentError(
-        f"❌ متغيرات البيئة التالية مفقودة: {', '.join(missing)}"
+        "❌ متغير البيئة GROQ_API_KEY مفقود! أضفه في GitHub Secrets أو ملف .env"
     )
 
 
 check_required_env_vars()
 
-# إعداد نموذج Groq عبر المزوّد المدمج openai مع base_url لتجنّب الحاجة إلى litellm
+# 1. نموذج Groq المجاني عبر المزوّد المدمج openai مع base_url
 groq_llm = LLM(
     model="openai/llama-3.3-70b-versatile",
     base_url="https://api.groq.com/openai/v1",
-    api_key=os.getenv("GROQ_API_KEY"),
+    api_key=os.getenv("GROQ_API_KEY").strip(),
 )
 
-# أداة البحث السريع عبر الويب
-search_tool = SerperDevTool(n_results=5)
 
-# إعداد وكيل البحث والتحليل
+# 2. أداة بحث مجانية بالكامل عبر DuckDuckGo بدون أي API Key إضافي
+@tool("free_web_search")
+def free_web_search(query: str) -> str:
+  """يبحث في الويب عن أحدث الأخبار والمعلومات باستخدام DuckDuckGo دون الحاجة لمفتاح API."""
+  try:
+    from ddgs import DDGS
+
+    results = []
+    with DDGS() as ddgs:
+      for r in ddgs.text(query, max_results=5):
+        title = r.get("title", "")
+        href = r.get("href", "")
+        body = r.get("body", "")
+        results.append(f"- العنوان: {title}\n  الرابط: {href}\n  الملخص: {body}")
+    return "\n\n".join(results) if results else "لم يتم العثور على نتائج."
+  except Exception as e:
+    return f"تعذر إجراء البحث حالياً: {e}"
+
+
+# 3. وكيل البحث والتحليل
 renewable_researcher = Agent(
     role="باحث متخصص في أخبار الطاقات المتجددة",
     goal=(
@@ -43,12 +58,12 @@ renewable_researcher = Agent(
         " التطورات الحديثة في الطاقة الشمسية، الرياح، وتخزين الطاقة، بالإضافة إلى"
         " المشاريع الاستراتيجية في الجزائر."
     ),
-    tools=[search_tool],
+    tools=[free_web_search],
     llm=groq_llm,
     verbose=True,
 )
 
-# تحديد المهمة البحثية
+# 4. المهمة البحثية
 research_task = Task(
     description=(
         "ابحث في شبكة الويب عن أحدث أخبار الطاقات المتجددة.\nقم بتضمين:\n1."
@@ -65,7 +80,7 @@ research_task = Task(
     agent=renewable_researcher,
 )
 
-# تجميع فريق العمل (الوكيل والمهمة)
+# 5. تجميع فريق العمل
 renewable_crew = Crew(
     agents=[renewable_researcher],
     tasks=[research_task],
@@ -73,7 +88,7 @@ renewable_crew = Crew(
 )
 
 
-# دالة إرسال التقرير عبر البريد الإلكتروني (Gmail SMTP)
+# 6. إرسال التقرير عبر البريد الإلكتروني (اختياري؛ يُتخطى تلقائياً إذا لم تُضبط بيانات البريد)
 def send_email_report(report_content: str):
   sender_email = os.getenv("SENDER_EMAIL")
   receiver_email = os.getenv("RECEIVER_EMAIL")
@@ -81,7 +96,8 @@ def send_email_report(report_content: str):
 
   if not sender_email or not receiver_email or not app_password:
     print(
-        "⚠️ تحذير: معلومات البريد الإلكتروني غير متكاملة، تم تخطي الإرسال."
+        "⚠️ معلومات البريد الإلكتروني غير مضبوطة، تم تخطي الإرسال عبر البريد"
+        " والاكتفاء بطباعة التقرير."
     )
     return
 
