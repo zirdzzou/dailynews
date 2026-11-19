@@ -21,13 +21,17 @@ def check_required_env_vars():
 
 check_required_env_vars()
 
+# إعداد نموذج Groq عبر المزوّد المدمج openai مع base_url لتجنّب الحاجة إلى litellm
 groq_llm = LLM(
-    model="groq/llama-3.3-70b-versatile",
+    model="openai/llama-3.3-70b-versatile",
+    base_url="https://api.groq.com/openai/v1",
     api_key=os.getenv("GROQ_API_KEY"),
 )
 
+# أداة البحث السريع عبر الويب
 search_tool = SerperDevTool(n_results=5)
 
+# إعداد وكيل البحث والتحليل
 renewable_researcher = Agent(
     role="باحث متخصص في أخبار الطاقات المتجددة",
     goal=(
@@ -44,10 +48,11 @@ renewable_researcher = Agent(
     verbose=True,
 )
 
+# تحديد المهمة البحثية
 research_task = Task(
     description=(
         "ابحث في شبكة الويب عن أحدث أخبار الطاقات المتجددة.\nقم بتضمين:\n1."
-        " أبرز التطورات العالمية في الطاقة المتجددة (شمسية، رياح، تخزين الطاقة).\n2."
+        " أبرز التطورات العالمية في الطاقة الشمسية، الرياح، وتخزين الطاقة.\n2."
         " المستجدات والمشاريع الخاصة بالجزائر في مجال الطاقات المتجددة (مثل مشاريع"
         " الطاقة الشمسية، خطط سوناطراك أو سونلغاز أو وزارة الطاقة).\n"
         "اكتب التقرير بلغة عربية فصحى احترافية ومقسماً بشكل منظم."
@@ -60,6 +65,7 @@ research_task = Task(
     agent=renewable_researcher,
 )
 
+# تجميع فريق العمل (الوكيل والمهمة)
 renewable_crew = Crew(
     agents=[renewable_researcher],
     tasks=[research_task],
@@ -67,6 +73,7 @@ renewable_crew = Crew(
 )
 
 
+# دالة إرسال التقرير عبر البريد الإلكتروني (Gmail SMTP)
 def send_email_report(report_content: str):
   sender_email = os.getenv("SENDER_EMAIL")
   receiver_email = os.getenv("RECEIVER_EMAIL")
@@ -98,7 +105,7 @@ def send_email_report(report_content: str):
 
 
 if __name__ == "__main__":
-  print("## 🚀 جاري تشغيل وكيل أخبار الطاقات المتجددة... ##")
+  print("## 🚀 جاري تشغيل وكيل أخبار الطاقات المتجددة عبر Groq... ##")
   result = renewable_crew.kickoff()
   report_text = getattr(result, "raw", str(result))
 
