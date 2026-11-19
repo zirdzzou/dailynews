@@ -1,15 +1,18 @@
-name: Renewable News Daily Report (No API Key)
+name: Renewable Energy & PV Standards Observatory
 
 on:
   schedule:
-    - cron: '0 7 * * *'
+    - cron: '0 7 * * *' # يعمل يومياً الساعة 7:00 UTC (8:00 صباحاً بتوقيت الجزائر)
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  run-report:
+  run-observatory:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -22,10 +25,17 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests ddgs
 
-      - name: Run Python Script
+      - name: Run Observatory Script
         env:
           SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
           RECEIVER_EMAIL: ${{ secrets.RECEIVER_EMAIL }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
         run: |
           python main.py
+
+      - name: Commit and Push Archive & Dashboard
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add archive/ docs/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update daily PV report and dashboard" && git push)
