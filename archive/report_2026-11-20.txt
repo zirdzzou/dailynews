@@ -1,0 +1,76 @@
+======================================================================
+🌱 النشرة اليومية للطاقات المتجددة ومعايير الاختبار الكهروضوئية
+تاريخ التوليد: 2026-11-20 15:52 UTC
+======================================================================
+
+☀️ مؤشرات الطقس والإشعاع الشمسي اليوم (الجزائر العاصمة - بوزريعة / بن عكنون):
+   - الحرارة: 15.1°C إلى 19.7°C | الإشعاع الشمسي التراكمي: 11.61 MJ/m² | مؤشر الأشعة فوق البنفسجية الأقصى: 3.65
+
+----------------------------------------------------------------------
+🇩🇿 مستجدات الطاقة المتجددة والمشاريع في الجزائر
+----------------------------------------------------------------------
+1. من عقود الكهرباء إلى استثمارات المحروقات.. الجزائر تقتحم سوق الطاقة الإيفوارية
+   المصدر: elayem | 2026-11-20T11:36:00+00:00
+   الملخص: تفتح الشراكة الجزائرية الإيفوارية في قطاع الطاقة آفاقا جديدة أمام المؤسسات الوطنية لتعزيز حضورها الاقتصادي والاستثماري في القارة الإفريقية
+   الرابط: https://elayem.news/من-عقود-الكهرباء-إلى-استثمارات-المحرو/
+
+2. حسان حويشة
+   المصدر: alaraby.co.uk | 2026-11-16T00:00:00+00:00
+   الملخص: حسان حويشة، صحافي وإعلامي جزائري. يتواصل نزيف نفوذ باريس الاقتصادي في الجزائر، إذ شهدت الفترة الأخيرة، مغادرات متتالية لكبرى الشركات ...
+   الرابط: https://www.alaraby.co.uk/author/60913/حسان-حويشة
+
+3. الصين وروسيا وأمريكا تعتزم زيادة توريد المنتجات النفطية لدول العالم
+   المصدر: Reuters | 2026-11-17T14:40:00+00:00
+   الملخص: حصري-مصادر: أورلين وقطر للطاقة في محادثات بشأن صفقة غاز مسال جديدة ذكرت ثلاثة مصادر مطلعة أن شركتي أورلين البولندية وقطر للطاقة بدأتا ...
+   الرابط: https://www.reuters.com/ar/business/energy/
+
+----------------------------------------------------------------------
+🔬 معايير الاختبار الكهروضوئية (IEC / ISO 17025) والمخابر
+----------------------------------------------------------------------
+1. Panasonic transforms glass windows into solar power plants, accelerates mass production of perovskite technology and begins selling first units for buildings
+   المصدر: en.clickpetroleoegas | 2026-11-01T15:52:02+00:00
+   الملخص: Panasonic announced in Tokyo on Tuesday, October 20, 2026, that it will mass-produce ENEFACE perovskite solar glass starting ...
+   الرابط: https://en.clickpetroleoegas.com.br/panasonic-turns-glass-windows-into-solar-power-plants-brings-mass-production-of-perovskite-solar-glass-forward-by-a-year-and-begins-selling-btl96/
+
+2. Gokin Solar named Kiwa PVEL 2026 Top Performer
+   المصدر: pv magazine International | 2026-11-01T15:52:02+00:00
+   الملخص: International performance testing and certification body Kiwa PVEL has named Gokin Solar’s GK-4-66HTBD series G12R TOPCon dual-glass modules as Top Performer” under its Product Qualification Program, ...
+   الرابط: https://www.pv-magazine.com/press-releases/gokin-solar-named-kiwa-pvel-2026-top-performer/
+
+3. Panasonic transforma janelas de vidro em usinas de energia solar, antecipa em um ano a produção em massa da tecnologia de perovskita e já vende as primeiras unidades para ...
+   المصدر: Click Petróleo e Gás | 2026-11-01T15:52:02+00:00
+   الملخص: Panasonic antecipa para abril de 2029 a produção em massa do vidro solar de perovskita ENEFACE, que transforma janelas em ...
+   الرابط: https://clickpetroleoegas.com.br/panasonic-transforma-janelas-de-vidro-em-usinas-de-energia-solar-antecipa-em-um-ano-a-producao-em-massa-da-tecnologia-de-perovskita-e-ja-vende-as-primeiras-unidades-para-btl96/
+
+4. Longi presents 25.2%-efficient solar module with triple-protection design
+   المصدر: pv magazine Australia | 2026-11-03T15:52:02+00:00
+   الملخص: Longi’s new Hi-MO X10 module features a triple-protection design to mitigate hotspots, electrical arcing, and microcracks in ...
+   الرابط: https://www.pv-magazine-australia.com/2026/11/20/longi-presents-25-2-efficient-solar-module-with-triple-protection-design/
+
+5. 贵金属浆料两条路线：降银与高端化的适用边界
+   المصدر: 搜狐 | 2026-10-29T15:52:02+00:00
+   الملخص: 贵金属浆料正被降银／少银化与高端化两股力量同时推动。本文按适用边界把两条路线分开：降银侧看成本结构与工艺兼容条件，高端侧看失效代价与材料电化学稳定性，并列出金浆、银钯浆、固化型银导体浆料对应的现行标准与2027 年合规时间节点。
+   الرابط: https://www.sohu.com/a/1103707654_122840018
+
+----------------------------------------------------------------------
+🌍 أبرز التطورات العالمية في الطاقة الشمسية وتخزين الطاقة
+----------------------------------------------------------------------
+1. Solar Thermoelectric Vehicle Cabin Cooling System Cuts Fuel Consumption by Up to 41 Percent
+   المصدر: BIOENGINEER | 2026-11-19T15:52:02+00:00
+   الملخص: An experimental solar-powered thermoelectric air conditioning system reduced light vehicle fuel consumption by up to 41.27 ...
+   الرابط: https://bioengineer.org/solar-thermoelectric-vehicle-cabin-cooling-system-cuts-fuel-consumption-by-up-to-41-percent/
+
+2. Solar Power for Ordinary Families: Is Uzbekistan's Rooftop Energy Transition Paying Off?
+   المصدر: UzDaily.uz | 2026-11-09T15:52:02+00:00
+   الملخص: Uzbekistan is seeing a growing number of household solar installations, while the government pays billions of soums for ...
+   الرابط: https://www.uzdaily.uz/en/solar-power-for-ordinary-families-is-uzbekistans-rooftop-energy-transition-paying-off/
+
+3. Sunwoda and Acelerex Sign 5 GWh Energy Storage MOU and First Project Contract at RE+ 26
+   المصدر: pv magazine International | 2026-11-19T15:52:02+00:00
+   الملخص: On November 17, 2026, Sunwoda and Acelerex signed a memorandum of understanding (MOU) at RE+ 26 in Las Vegas, establishing a five-year cumulative energy storage deployment target of 5 GWh across ...
+   الرابط: https://www.pv-magazine.com/press-releases/sunwoda-and-acelerex-sign-5-gwh-energy-storage-mou-and-first-project-contract-at-re-26/
+
+4. Enphase highlights new batteries, bidirectional charging
+   المصدر: pv magazine International | 2026-11-18T15:52:02+00:00
+   الملخص: Enphase is rolling out residential and commercial storage, meter-collared vehicle-to-grid charging, and a medium-voltage ...
+   الرابط: https://www.pv-magazine.com/2026/11/20/enphase-highlights-new-batteries-bidirectional-charging-and-800-vdc-sst-gear/
