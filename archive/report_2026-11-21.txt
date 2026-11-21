@@ -1,0 +1,67 @@
+======================================================================
+🌱 النشرة اليومية للطاقات المتجددة ومعايير الاختبار الكهروضوئية
+تاريخ التوليد: 2026-11-21 15:01 UTC
+======================================================================
+
+☀️ مؤشرات الطقس والإشعاع الشمسي اليوم (الجزائر العاصمة - بوزريعة / بن عكنون):
+   - الحرارة: 13.0°C إلى 23.0°C | الإشعاع الشمسي التراكمي: 11.76 MJ/m² | مؤشر الأشعة فوق البنفسجية الأقصى: 3.7
+
+----------------------------------------------------------------------
+🇩🇿 مستجدات الطاقة المتجددة والمشاريع في الجزائر
+----------------------------------------------------------------------
+1. من عقود الكهرباء إلى استثمارات المحروقات.. الجزائر تقتحم سوق الطاقة الإيفوارية
+   المصدر: elayem | 2026-11-20T11:36:00+00:00
+   الملخص: تفتح الشراكة الجزائرية الإيفوارية في قطاع الطاقة آفاقا جديدة أمام المؤسسات الوطنية لتعزيز حضورها الاقتصادي والاستثماري في القارة الإفريقية
+   الرابط: https://elayem.news/من-عقود-الكهرباء-إلى-استثمارات-المحرو/
+
+2. حسان حويشة
+   المصدر: alaraby.co.uk | 2026-11-19T00:01:00+00:00
+   الملخص: حسان حويشة، صحافي وإعلامي جزائري. يتواصل نزيف نفوذ باريس الاقتصادي في الجزائر، إذ شهدت الفترة الأخيرة، مغادرات متتالية لكبرى الشركات ...
+   الرابط: https://www.alaraby.co.uk/author/60913/حسان-حويشة
+
+3. الصين وروسيا وأمريكا تعتزم زيادة توريد المنتجات النفطية لدول العالم
+   المصدر: Reuters | 2026-11-19T14:22:00+00:00
+   الملخص: حصري-مصادر: أورلين وقطر للطاقة في محادثات بشأن صفقة غاز مسال جديدة ذكرت ثلاثة مصادر مطلعة أن شركتي أورلين البولندية وقطر للطاقة بدأتا ...
+   الرابط: https://www.reuters.com/ar/business/energy/
+
+----------------------------------------------------------------------
+🔬 معايير الاختبار الكهروضوئية (IEC / ISO 17025) والمخابر
+----------------------------------------------------------------------
+1. RxERP Outlines What the FDA’s Move to 12-Digit NDCs Means for Pharma Product Data
+   المصدر: Morningstar | 2026-10-29T15:01:43+00:00
+   الملخص: Under the FDA’s final rule, the uniform 12-digit NDC takes effect March 7, 2033, with a labeling transition through March 6, 2036. The rule itself leaves HIPAA standards unchanged, while the FDA ...
+   الرابط: https://www.morningstar.com/news/business-wire/20261120397394/rxerp-outlines-what-the-fdas-move-to-12-digit-ndcs-means-for-pharma-product-data
+
+2. Are Solar Panels Waterproof? (2026) - ConsumerAffairs
+   المصدر: ConsumerAffairs | Sun, 08 Nov 2026 17:39:25 GMT
+   الرابط: https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTFTV3RrMEZsbmRXVHVHamZMR1dOaUxQY0RWUWo4eEJEMl9jWU1rT203OVNxU3BPMC1tSUpteTJWTkxyaEVsZnJYRklaQkd4WTlDd3I3dm9vbUFyQ3Y1ZE5wZmN2c0tfeUxVUUloN0lqRUZ0UmxNdTBObkVJV2VmeHJyNA?oc=5
+
+3. Five Reputable Solar Panel Manufacturing Equipment Companies in China 2026: Advancing High-Efficiency PV Production - The Des Moines Register
+   المصدر: The Des Moines Register | Fri, 30 Oct 2026 11:56:04 GMT
+   الرابط: https://news.google.com/rss/articles/CBMihwJBVV95cUxQZmhlQlhfaWVXbVgxb3RKanFrS0p1VnljcjRFTF9PcTI0VllZVTVac0pWaEJoSC12dExTeFpQUHZXTUw1UFdOdmRSYk9QWWRJbHdLMkU3dkdkNFl1TmZ1ZzVKUlhoNHRYaHJ1OExqbVpvNW0xQ1h6UG91TUVLdE4yM0J0T0M3eElpd3l0Um1XTHRZTzJQeEJsVUpsWHBlMnB1bE9RcWdzbmY1dFc5eGNkaFM2UVo5WVZjRHo0UThpblM1ZnpKTHJBSTlId1dyN0lDQnBVTURUWjN0TEVzYmZOeFc5OFA1VGJPWWpYZF95d0pldVFUYjl1V1lSN1d6ZnlhSDhBUGtyWQ?oc=5
+
+4. Solar Irradiance: Components, Standards & Sensors - CASRAI
+   المصدر: CASRAI | Mon, 09 Nov 2026 08:00:00 GMT
+   الرابط: https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMQ29FNDJIVVhNRnB0M1lBZEFOcWxqTnV3clNjbTlmTUo4dXJVNXgzaFE5d0JqcXo3NFFuOVM2T2FyMW9lZkp0SEtkMnJuRy1fdmYwcg?oc=5
+
+5. Maintaining trust in new tech - pv magazine Global
+   المصدر: pv magazine Global | Sat, 07 Nov 2026 08:00:00 GMT
+   الرابط: https://news.google.com/rss/articles/CBMieEFVX3lxTFA2dWh5aE0xcW5PeUhwMEFWNE5SSjBxQUV4OWhSZ3ZiMm03M0hCZnRQYlV2T05yYVB6RGhfY3ZUb3c4dzNMTDJmLVBHX3RudGxDTWpKelNadzlWMmdMb3VhVDBLRkM1UU0tdktLZ1R2ckJSSnA4QVRuNw?oc=5
+
+----------------------------------------------------------------------
+🌍 أبرز التطورات العالمية في الطاقة الشمسية وتخزين الطاقة
+----------------------------------------------------------------------
+1. Hoymiles Power Electronic Inc. Usa Showcases Latest Residential Solar and Energy Storage Solutions At Re+ 2026
+   المصدر: MarketScreener | 2026-11-01T15:01:44+00:00
+   الملخص: Hoymiles Power Electronic Inc. USA showcased its latest residential solar and energy storage solutions at RE+ 2026, featuring ...
+   الرابط: https://www.marketscreener.com/news/hoymiles-power-electronic-inc-usa-showcases-latest-residential-solar-and-energy-storage-solutions-a-ce785ed3dd8cf322
+
+2. Solar Power for Ordinary Families: Is Uzbekistan's Rooftop Energy Transition Paying Off?
+   المصدر: UzDaily.uz | 2026-10-31T15:01:44+00:00
+   الملخص: Uzbekistan is seeing a growing number of household solar installations, while the government pays billions of soums for ...
+   الرابط: https://www.uzdaily.uz/en/solar-power-for-ordinary-families-is-uzbekistans-rooftop-energy-transition-paying-off/
+
+3. Unigrid looks to fill gaps in lithium-ion storage with effective sodium-ion alternatives
+   المصدر: pv magazine International | 2026-11-15T15:01:44+00:00
+   الملخص: According to Tan, the prevailing solution has been to use lithium-titanate oxide (LTO) batteries, which have better cycling ...
+   الرابط: https://www.pv-magazine.com/2026/11/21/unigrid-looks-to-fill-gaps-in-lithium-ion-storage-with-effective-sodium-ion-alternatives/
