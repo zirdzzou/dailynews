@@ -1,0 +1,1 @@
+# Python\n__pycache__/\n*.py[cod]\n*.pyo\n*.pyd\n\n# Virtual environments\n.venv/\nvenv/\nenv/\n\n# Secrets and local configuration\n.env\n.env.*\n!.env.example\n\n# Editors and operating systems\n.vscode/\n.idea/\n.DS_Store\nThumbs.db\n\n# Test and build artifacts\n.pytest_cache/\n.coverage\nhtmlcov/\nbuild/\ndist/\n*.egg-info/\n
