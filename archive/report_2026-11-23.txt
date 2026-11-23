@@ -1,0 +1,81 @@
+======================================================================
+🌱 النشرة اليومية للطاقات المتجددة ومعايير الاختبار الكهروضوئية
+تاريخ التوليد: 2026-11-23 18:53 UTC
+======================================================================
+
+☀️ مؤشرات الطقس والإشعاع الشمسي اليوم (الجزائر العاصمة - بوزريعة / بن عكنون):
+   - الحرارة: 14.3°C إلى 18.7°C | الإشعاع الشمسي التراكمي: 8.99 MJ/m² | مؤشر الأشعة فوق البنفسجية الأقصى: 3.6
+
+----------------------------------------------------------------------
+🇩🇿 مستجدات الطاقة المتجددة والمشاريع في الجزائر
+----------------------------------------------------------------------
+1. من عقود الكهرباء إلى استثمارات المحروقات.. الجزائر تقتحم سوق الطاقة الإيفوارية
+   المصدر: elayem | 2026-11-20T11:36:00+00:00
+   الملخص: تفتح الشراكة الجزائرية الإيفوارية في قطاع الطاقة آفاقا جديدة أمام المؤسسات الوطنية لتعزيز حضورها الاقتصادي والاستثماري في القارة الإفريقية
+   الرابط: https://elayem.news/من-عقود-الكهرباء-إلى-استثمارات-المحرو/
+
+2. أخبار الطاقة | أهم عناوين الطاقة | رويترز
+   المصدر: Reuters | 2026-11-19T14:22:00+00:00
+   الملخص: بنك أوف أمريكا يبقي توقعاته لسعر برنت دون تغيير عند 80 دولارا في 2027 أبقى بنك أوف أمريكا على توقعه الأساسي لسعر خام برنت عند 80 دولارا للبرميل في ...
+   الرابط: https://www.reuters.com/ar/business/energy/
+
+3. حسان حويشة
+   المصدر: alaraby.co.uk | 2026-11-21T23:59:00+00:00
+   الملخص: حسان حويشة، صحافي وإعلامي جزائري. يتواصل نزيف نفوذ باريس الاقتصادي في الجزائر، إذ شهدت الفترة الأخيرة، مغادرات متتالية لكبرى الشركات ...
+   الرابط: https://www.alaraby.co.uk/author/60913/حسان-حويشة
+
+----------------------------------------------------------------------
+🔬 معايير الاختبار الكهروضوئية (IEC / ISO 17025) والمخابر
+----------------------------------------------------------------------
+1. Perovskite Solar Cells Offer Distinct Facade Advantages but Face Urban Durability Hurdles
+   المصدر: BIOENGINEER | 2026-11-05T18:53:31+00:00
+   الملخص: A systematic review evaluates perovskite solar cells for building integration, highlighting their substantial urban facade ...
+   الرابط: https://bioengineer.org/perovskite-solar-cells-offer-distinct-facade-advantages-but-face-urban-durability-hurdles/
+
+2. Microchip AVR® SD MCUs Enable Simplified Development of IEC 60730 Class C-Compliant Systems
+   المصدر: Yahoo Finance | 2026-11-21T18:53:31+00:00
+   الملخص: UL Recognition for Components independently validates the family's hardware safety architecture for functional safety ...
+   الرابط: https://finance.yahoo.com/technology/articles/microchip-avr-sd-mcus-enable-160300303.html
+
+3. 5 Oscillating Multi-Tool Brands With Better Ratings Than Milwaukee
+   المصدر: SlashGear | 2026-11-05T18:53:31+00:00
+   الملخص: Milwaukee's oscillating tools face tough competition from Bosch, DeWalt, Dremel, Fein, and Flex in expert reviews. Explore ...
+   الرابط: https://www.slashgear.com/2318845/oscillating-multi-tools-better-ratings-than-milwaukee/
+
+4. US Navy Awards $7.125 Billion Contract To 28 Companies To Modernise Electronic Warfare Systems On Its Ships
+   المصدر: Marine Insight | 2026-11-17T18:53:31+00:00
+   الملخص: The U.S Navy has awarded a $7.125 billion indefinite-delivery, indefinite-quantity (IDIQ) contract to 28 companies, after ...
+   الرابط: https://www.marineinsight.com/us-navy-awards-7-125-billion-contract-to-28-companies-to-modernise-electronic-warfare-systems-on-its-ships/
+
+5. ClearVue Technologies Shareholder Webinar Discloses 93-Project Pipeline and Hong Kong Office Opening
+   المصدر: kalkine | 2026-11-18T18:53:31+00:00
+   الملخص: ClearVue Technologies (ASX:CPV) has released materials from a shareholder webinar presented by Managing Director and CEO Doug ...
+   الرابط: https://kalkine.com.au/news/announcements/clearvue-technologies-shareholder-webinar-discloses-93-project-pipeline-and-hong-kong-office-opening
+
+----------------------------------------------------------------------
+🌍 أبرز التطورات العالمية في الطاقة الشمسية وتخزين الطاقة
+----------------------------------------------------------------------
+1. U.S. solar manufacturing enters the ‘Third Wave’
+   المصدر: pv magazine USA | 2026-11-20T18:53:32+00:00
+   الملخص: Beyond assembly, beyond announcements, U.S. solar manufacturing has entered a new stage of expansion in capital-intensive upstream processes.
+   الرابط: https://pv-magazine-usa.com/2026/11/23/u-s-solar-manufacturing-enters-the-third-wave/
+
+2. RE+2026: 14 Chinese Companies, Including Trina Solar and HiTHIUM, to Exhibit
+   المصدر: EnergyTrend | 2026-11-16T18:53:32+00:00
+   الملخص: From November 17th to 19th local time, North American Clean Energy Exhibition RE+ 2026 Held in Las Vegas, USA. During the exhibition, Trina Solar, ...
+   الرابط: https://www.energytrend.com/news/20261123-52571.html
+
+3. Solar Fences: Vertical Panels That Farm Power at Sunrise
+   المصدر: Intelligent Living | 2026-11-05T18:53:32+00:00
+   الملخص: Solar fences use vertical bifacial panels to generate morning and winter power while crops and cattle thrive between the rows ...
+   الرابط: https://www.intelligentliving.co/solar-fences-vertical-panels-farm/
+
+4. Jordan plans 200 MW solar, 100 MW/400 MWh storage projects
+   المصدر: pv magazine International | 2026-11-16T18:53:32+00:00
+   الملخص: Investor prequalification for the solar project is expected to open in February 2027, followed by prequalification for the battery storage project a month later.
+   الرابط: https://www.pv-magazine.com/2026/11/23/jordan-plans-200-mw-solar-100-mw-400-mwh-storage-projects/
+
+5. Lebanon looks to ramp up solar, storage deployments
+   المصدر: pv magazine International | 2026-11-16T18:53:32+00:00
+   الملخص: Lebanon is working towards adding at least 3 GW of electricity generation capacity in the coming years, most of which is ...
+   الرابط: https://www.pv-magazine.com/2026/11/23/lebanon-looks-to-ramp-up-solar-storage-deployments/
