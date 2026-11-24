@@ -1,0 +1,71 @@
+======================================================================
+🌱 النشرة اليومية للطاقات المتجددة ومعايير الاختبار الكهروضوئية
+تاريخ التوليد: 2026-11-24 18:30 UTC
+======================================================================
+
+☀️ مؤشرات الطقس والإشعاع الشمسي اليوم (الجزائر العاصمة - بوزريعة / بن عكنون):
+   - الحرارة: 12.1°C إلى 22.7°C | الإشعاع الشمسي التراكمي: 11.39 MJ/m² | مؤشر الأشعة فوق البنفسجية الأقصى: 3.55
+
+----------------------------------------------------------------------
+🇩🇿 مستجدات الطاقة المتجددة والمشاريع في الجزائر
+----------------------------------------------------------------------
+1. من عقود الكهرباء إلى استثمارات المحروقات.. الجزائر تقتحم سوق الطاقة الإيفوارية
+   المصدر: elayem | 2026-11-20T11:36:00+00:00
+   الملخص: تفتح الشراكة الجزائرية الإيفوارية في قطاع الطاقة آفاقا جديدة أمام المؤسسات الوطنية لتعزيز حضورها الاقتصادي والاستثماري في القارة الإفريقية
+   الرابط: https://elayem.news/من-عقود-الكهرباء-إلى-استثمارات-المحرو/
+
+2. أخبار الطاقة | أهم عناوين الطاقة | رويترز
+   المصدر: Reuters | 2026-11-23T14:39:00+00:00
+   الملخص: بنك أوف أمريكا يبقي توقعاته لسعر برنت دون تغيير عند 80 دولارا في 2027 أبقى بنك أوف أمريكا على توقعه الأساسي لسعر خام برنت عند 80 دولارا للبرميل في ...
+   الرابط: https://www.reuters.com/ar/business/energy/
+
+3. حسان حويشة
+   المصدر: alaraby.co.uk | 2026-11-21T23:59:00+00:00
+   الملخص: حسان حويشة، صحافي وإعلامي جزائري. يتواصل نزيف نفوذ باريس الاقتصادي في الجزائر، إذ شهدت الفترة الأخيرة، مغادرات متتالية لكبرى الشركات ...
+   الرابط: https://www.alaraby.co.uk/author/60913/حسان-حويشة
+
+----------------------------------------------------------------------
+🔬 معايير الاختبار الكهروضوئية (IEC / ISO 17025) والمخابر
+----------------------------------------------------------------------
+1. Pickering validates custom Series 620 high-voltage relay with partial discharge testing
+   المصدر: Charged EVs | 2026-11-21T18:30:55+00:00
+   الملخص: Pickering Electronics validates its custom Series 620 high-voltage relay using partial discharge testing to ensure superior ...
+   الرابط: https://chargedevs.com/newswire/pickering-validates-custom-series-620-high-voltage-relay-with-partial-discharge-testing/
+
+2. Spectrally Tunable LED Booth Achieves Grade AA Standardized Daylight for Sensory Testing
+   المصدر: BIOENGINEER | 2026-11-21T18:30:55+00:00
+   الملخص: Researchers developed a 22-channel spectrally tunable LED light booth that achieves Grade AA daylight simulation and complies ...
+   الرابط: https://bioengineer.org/spectrally-tunable-led-booth-achieves-grade-aa-standardized-daylight-for-sensory-testing/
+
+3. TVA à 5,5 % sur le solaire : la résistance à la grêle comme critère fiscal ?
+   المصدر: pv magazine France | 2026-11-19T18:30:55+00:00
+   الملخص: Un arrêté révisant la TVA à 5,5 % sur les installations photovoltaïques inférieures à 9 kWc devrait être publié prochainement ...
+   الرابط: https://www.pv-magazine.fr/2026/11/24/tva-a-55-sur-le-solaire-la-resistance-a-la-grele-comme-critere-fiscal/
+
+----------------------------------------------------------------------
+🌍 أبرز التطورات العالمية في الطاقة الشمسية وتخزين الطاقة
+----------------------------------------------------------------------
+1. U.S. solar manufacturing enters the ‘Third Wave’
+   المصدر: pv magazine International | 2026-11-20T18:30:55+00:00
+   الملخص: Beyond assembly, beyond announcements, U.S. solar manufacturing has entered a new stage of expansion in capital-intensive ...
+   الرابط: https://www.pv-magazine.com/2026/11/24/u-s-solar-manufacturing-enters-the-third-wave/
+
+2. Solar Transformer Architecture Quantifies Photovoltaic Uncertainty While Slashing Grid Prediction Errors
+   المصدر: BIOENGINEER | 2026-11-17T18:30:55+00:00
+   الملخص: Researchers have developed an uncertainty-quantified solar Transformer architecture that integrates multimodal meteorological ...
+   الرابط: https://bioengineer.org/solar-transformer-architecture-quantifies-photovoltaic-uncertainty-while-slashing-grid-prediction-errors/
+
+3. Cyprus plans to deploy over 300 MW of battery storage
+   المصدر: pv magazine International | 2026-11-20T18:30:55+00:00
+   الملخص: With Cyprus having more than 1 GW of installed solar capacity against average electricity demand of around 650 MW, its ...
+   الرابط: https://www.pv-magazine.com/2026/11/24/cyprus-plans-to-deploy-over-300-mw-of-battery-storage/
+
+4. Ending the “solar coaster”: Industry leaders push for durable industrial policy, solid-state transformers, and Section 45X certainty
+   المصدر: pv magazine USA | 2026-11-20T18:30:55+00:00
+   الملخص: At an on-the-record media roundtable hosted by the Solar Energy Industries Association, executives from Qcells, Enphase, and ...
+   الرابط: https://pv-magazine-usa.com/2026/11/24/ending-the-solar-coaster-industry-leaders-push-for-durable-industrial-policy-solid-state-transformers-and-section-45x-certainty/
+
+5. Why The Next Leap In Solar Depends On Better Cells And Smarter Systems
+   المصدر: Forbes | 2026-11-11T18:30:55+00:00
+   الملخص: Solar is already a major source of new generating capacity in the United States, offering a practical way to meet rising ...
+   الرابط: https://www.forbes.com/sites/hanwha-brandvoice/2026/11/24/why-the-next-leap-in-solar-depends-on-better-cells-and-smarter-systems/
