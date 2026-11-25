@@ -1,0 +1,74 @@
+======================================================================
+🌱 النشرة اليومية للطاقات المتجددة ومعايير الاختبار الكهروضوئية
+تاريخ التوليد: 2026-11-25 17:44 UTC
+======================================================================
+
+☀️ مؤشرات الطقس والإشعاع الشمسي اليوم (الجزائر العاصمة - بوزريعة / بن عكنون):
+   - الحرارة: 13.6°C إلى 20.3°C | الإشعاع الشمسي التراكمي: 5.16 MJ/m² | مؤشر الأشعة فوق البنفسجية الأقصى: 2.75
+
+----------------------------------------------------------------------
+🇩🇿 مستجدات الطاقة المتجددة والمشاريع في الجزائر
+----------------------------------------------------------------------
+1. من عقود الكهرباء إلى استثمارات المحروقات.. الجزائر تقتحم سوق الطاقة الإيفوارية
+   المصدر: elayem | 2026-11-20T11:36:00+00:00
+   الملخص: تفتح الشراكة الجزائرية الإيفوارية في قطاع الطاقة آفاقا جديدة أمام المؤسسات الوطنية لتعزيز حضورها الاقتصادي والاستثماري في القارة الإفريقية
+   الرابط: https://elayem.news/من-عقود-الكهرباء-إلى-استثمارات-المحرو/
+
+2. أخبار الطاقة | أهم عناوين الطاقة | رويترز
+   المصدر: Reuters | 2026-11-25T14:55:00+00:00
+   الملخص: تتجه قطر لتسجيل أعلى مستوى للصادرات الشهرية من الغاز الطبيعي المسال منذ اندلاع الصراع بين الولايات المتحدة وإيران، رغم الارتفاع الحاد في ...
+   الرابط: https://www.reuters.com/ar/business/energy/
+
+3. حسان حويشة
+   المصدر: alaraby.co.uk | 2026-11-21T23:59:00+00:00
+   الملخص: حسان حويشة، صحافي وإعلامي جزائري. يتواصل نزيف نفوذ باريس الاقتصادي في الجزائر، إذ شهدت الفترة الأخيرة، مغادرات متتالية لكبرى الشركات ...
+   الرابط: https://www.alaraby.co.uk/author/60913/حسان-حويشة
+
+----------------------------------------------------------------------
+🔬 معايير الاختبار الكهروضوئية (IEC / ISO 17025) والمخابر
+----------------------------------------------------------------------
+1. Review Details Material Compatibility and Reliability Limits in Immersion Cooling Fluids
+   المصدر: BIOENGINEER | 2026-11-03T17:44:07+00:00
+   الملخص: A systematic review provides evaluation methodologies and material compatibility guidelines for liquid immersion cooling fluids, analyzing the chemical, mechanical, and electrical interactions across ...
+   الرابط: https://bioengineer.org/review-details-material-compatibility-and-reliability-limits-in-immersion-cooling-fluids/
+
+2. Biete 10,08 kWp / 56x Aleo S16-180w Module
+   المصدر: photovoltaikforum | 2026-11-19T17:44:07+00:00
+   الملخص: Aus aktuellem Anlass bitten wir Euch die Angebote/Anbieter genau zu prüfen, bevor ihr in Vorleistung geht! Siehe auch unter VORSICHT bei Käufen im Internet und in Foren! Auch hier im Photovoltaikforum ...
+   الرابط: https://www.photovoltaikforum.com/core/marketplace/entry/4456-10-08-kwp-56x-aleo-s16-180w-module/
+
+3. Five Reputable Solar Panel Manufacturing Equipment Companies in China 2026: Advancing High-Efficiency PV Production - The Des Moines Register
+   المصدر: The Des Moines Register | Fri, 30 Oct 2026 11:56:04 GMT
+   الرابط: https://news.google.com/rss/articles/CBMihwJBVV95cUxQZmhlQlhfaWVXbVgxb3RKanFrS0p1VnljcjRFTF9PcTI0VllZVTVac0pWaEJoSC12dExTeFpQUHZXTUw1UFdOdmRSYk9QWWRJbHdLMkU3dkdkNFl1TmZ1ZzVKUlhoNHRYaHJ1OExqbVpvNW0xQ1h6UG91TUVLdE4yM0J0T0M3eElpd3l0Um1XTHRZTzJQeEJsVUpsWHBlMnB1bE9RcWdzbmY1dFc5eGNkaFM2UVo5WVZjRHo0UThpblM1ZnpKTHJBSTlId1dyN0lDQnBVTURUWjN0TEVzYmZOeFc5OFA1VGJPWWpYZF95d0pldVFUYjl1V1lSN1d6ZnlhSDhBUGtyWQ?oc=5
+
+4. Solar Irradiance: Components, Standards & Sensors - CASRAI
+   المصدر: CASRAI | Mon, 09 Nov 2026 08:00:00 GMT
+   الرابط: https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMQ29FNDJIVVhNRnB0M1lBZEFOcWxqTnV3clNjbTlmTUo4dXJVNXgzaFE5d0JqcXo3NFFuOVM2T2FyMW9lZkp0SEtkMnJuRy1fdmYwcg?oc=5
+
+5. Maintaining trust in new tech - pv magazine Global
+   المصدر: pv magazine Global | Sat, 07 Nov 2026 08:00:00 GMT
+   الرابط: https://news.google.com/rss/articles/CBMieEFVX3lxTFA2dWh5aE0xcW5PeUhwMEFWNE5SSjBxQUV4OWhSZ3ZiMm03M0hCZnRQYlV2T05yYVB6RGhfY3ZUb3c4dzNMTDJmLVBHX3RudGxDTWpKelNadzlWMmdMb3VhVDBLRkM1UU0tdktLZ1R2ckJSSnA4QVRuNw?oc=5
+
+----------------------------------------------------------------------
+🌍 أبرز التطورات العالمية في الطاقة الشمسية وتخزين الطاقة
+----------------------------------------------------------------------
+1. Battery energy storage systems (BESS)
+   المصدر: www.kingcounty.gov | 2026-11-17T17:44:08+00:00
+   الملخص: These systems store electricity from the grid or on-site generation sources, including solar and wind. Some energy sources don’t produce power continuously, and a BESS can store electricity when it’s ...
+   الرابط: https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/battery-energy-storage-systems
+
+2. Duke Energy plans $756 million battery project in NC. Could it help lower power costs? - WRAL
+   المصدر: WRAL | Wed, 18 Nov 2026 21:14:38 GMT
+   الرابط: https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGNFNmFvSFdSYmszZ0xuMllIeU1WX05HMEF0TDhubC1GZ0hkQ3hiM0ViYWhVMW9QOFR6bzJLZ2JqYVlHM1plNzZYeTE5d1RoVmRVeF9vV2o4VEgxREJUYlhWX0V0SXNMbHJTNnI2WFdhOGxVNHlha2pGS1V5dEdjVU1sTjZ1Q0NqUWhyRXJRSQ?oc=5
+
+3. Battery storage skyrockets in Georgia. Why big power and clean energy groups are aligned - Columbus Ledger-Enquirer
+   المصدر: Columbus Ledger-Enquirer | Mon, 23 Nov 2026 10:00:00 GMT
+   الرابط: https://news.google.com/rss/articles/CBMiekFVX3lxTE5LSnJRbmtqMlJQdm12Ulp1VnJPOElmWXNrSUxOMjVPRVZwbU52TjVKeDRWYmljaGdELWRGQ0hUQUtqYWw1ZG9rSlBBQkl6MzRBeUNaOGE4eVg3NTR4TGExSTRpV0dmcXg2dkp1UVhjN29GZjVOTWt1Zm1R0gF6QVVfeXFMTjRYREJ1bFI2Y1N3NDNzWHA1LTE4Z0hQS3dCcnpiTWo2TEdXdTJveWo3SEd6YXJNZkpiNTJTSDBNeHo5X2FFQllBVUw0Ti1INWgxbU9lSy1pUGFjZmJXbTFReVI4eEVuZVdqZmNlLVZlLTVlWmJRMFFGOHc?oc=5
+
+4. The world doesn’t need solar or wind — it needs both - Grist
+   المصدر: Grist | Mon, 23 Nov 2026 09:45:21 GMT
+   الرابط: https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzlQdFRQU3pKeExSY2tkaEM2M0gwMll0WDI5bGF6NmpGNWNMTW12VV94Ynl1aVFwb3ZUVjRrM0ZrUXRQOVBjTmtIZVR3OXQ4V2VrR0VQOUZudkYzM1NldDRZeGthWk9TZVFRWXNscWlNajF4aHdLMzFVem9wZ3N4MzY5bzl3bTd6SXdCTFZR?oc=5
+
+5. Greenvolt Power breaks ground at its biggest US solar and battery storage project to date - pv magazine USA
+   المصدر: pv magazine USA | Wed, 25 Nov 2026 14:19:39 GMT
+   الرابط: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2tVUVl6TXd5X1ZXQlBnZkN0eUg2WkRRa1FROEx1UjhoZVlEY0xRVnRBemkycFd1U3N2UHplRzJKYkVLY2phbmtSRzhZMHVkV19Lci1SbzZZMkZ4V2lsQnF6RnJkcVhTVFF0WGtua0g4NWVKalJWV0M1MjNadks1MjFNT3JZRGwwSFYzVXhDTTFiMU9lOTVzOVV0dnljc3NSNVZHMmFpMTFLRG9TN2x4d2NoOGp6bjJwYlRlRVVlbUNleU11clh0cQ?oc=5
